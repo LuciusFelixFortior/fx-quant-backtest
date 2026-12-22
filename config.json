@@ -1,0 +1,119 @@
+{
+  "name": "FX Quant 外汇十策略模拟盘",
+  "symbols": [
+    "EURUSD=X",
+    "GBPUSD=X",
+    "USDJPY=X",
+    "AUDUSD=X",
+    "USDCAD=X",
+    "USDCHF=X",
+    "NZDUSD=X",
+    "EURGBP=X",
+    "EURJPY=X",
+    "GBPJPY=X"
+  ],
+  "fee_bps": 3,
+  "allow_short": true,
+  "strategies": [
+    {
+      "id": "01-ma-trend",
+      "name": "1 均线趋势 MA Trend",
+      "type": "dual_ma",
+      "params": {
+        "fast": 20,
+        "slow": 60,
+        "gross": 0.95,
+        "min_score": 0.002
+      }
+    },
+    {
+      "id": "02-donchian",
+      "name": "2 唐奇安突破 Donchian",
+      "type": "breakout",
+      "params": {
+        "window": 40,
+        "gross": 0.95,
+        "min_score": 0.0
+      }
+    },
+    {
+      "id": "03-momentum-ls",
+      "name": "3 动量多空 Momentum L/S",
+      "type": "momentum",
+      "params": {
+        "window": 50,
+        "mom": 20,
+        "top_n": 3,
+        "gross": 0.95
+      }
+    },
+    {
+      "id": "04-ema",
+      "name": "4 EMA交叉",
+      "type": "ema_cross",
+      "params": {
+        "fast": 12,
+        "slow": 26,
+        "gross": 0.95,
+        "min_score": 0.001
+      }
+    },
+    {
+      "id": "05-macd",
+      "name": "5 MACD趋势",
+      "type": "macd",
+      "params": {
+        "gross": 0.9,
+        "min_score": 0.0002
+      }
+    },
+    {
+      "id": "06-rsi-reversion",
+      "name": "6 RSI均值回归",
+      "type": "rsi_reversion",
+      "params": {
+        "window": 14,
+        "gross": 0.85,
+        "min_score": 0.15
+      }
+    },
+    {
+      "id": "07-bollinger-reversion",
+      "name": "7 布林带回归",
+      "type": "bollinger_reversion",
+      "params": {
+        "window": 20,
+        "gross": 0.85,
+        "min_score": 1.0
+      }
+    },
+    {
+      "id": "08-vol-breakout",
+      "name": "8 波动率突破 Vol Breakout",
+      "type": "vol_breakout",
+      "params": {
+        "gross": 0.9,
+        "min_score": 0.5
+      }
+    },
+    {
+      "id": "09-dual-timeframe",
+      "name": "9 双周期趋势 Dual Timeframe",
+      "type": "dual_timeframe",
+      "params": {
+        "gross": 0.95,
+        "min_score": 0.005
+      }
+    },
+    {
+      "id": "10-grid",
+      "name": "10 网格回归 Grid-Lite",
+      "type": "grid",
+      "params": {
+        "window": 20,
+        "gross": 0.85,
+        "min_score": 0.25
+      }
+    }
+  ]
+}
