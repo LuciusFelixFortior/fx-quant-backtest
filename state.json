@@ -1,6 +1,6 @@
 {
   "inception": "2026-12-21T18:36:44.793773+00:00",
-  "runs": 7,
+  "runs": 8,
   "accounts": {
     "01-ma-trend": {
       "cash": 6898.575000000001,
@@ -16,14 +16,17 @@
         "EURJPY=X": -2.7468079200592155,
         "GBPJPY=X": -2.3000639175657094
       },
-      "last_equity": 5001.87
+      "last_equity": 5004.74,
+      "last_borrow_ts": "2026-12-23T16:01:55+00:00"
     },
     "02-donchian": {
-      "cash": 5473.092765409778,
+      "cash": 5947.830857618992,
       "positions": {
-        "GBPJPY=X": -2.3001133046938116
+        "GBPJPY=X": -2.3001133046938116,
+        "GBPUSD=X": -372.80621477164965
       },
-      "last_equity": 4998.25
+      "last_equity": 4998.6,
+      "last_borrow_ts": "2026-12-23T16:01:55+00:00"
     },
     "03-momentum-ls": {
       "cash": 4992.3334079376355,
@@ -35,7 +38,8 @@
         "USDCAD=X": 550.8578925257204,
         "NZDUSD=X": -1466.1726997454987
       },
-      "last_equity": 4999.53
+      "last_equity": 5002.57,
+      "last_borrow_ts": "2026-12-23T16:01:55+00:00"
     },
     "04-ema": {
       "cash": 6423.717500000001,
@@ -50,7 +54,8 @@
         "EURJPY=X": -2.7468079200592155,
         "GBPJPY=X": -2.3000639175657094
       },
-      "last_equity": 5001.5
+      "last_equity": 5005.05,
+      "last_borrow_ts": "2026-12-23T16:01:55+00:00"
     },
     "05-macd": {
       "cash": 4996.467720235872,
@@ -64,7 +69,8 @@
         "EURUSD=X": -421.22044396329454,
         "USDCHF=X": 518.9447532399656
       },
-      "last_equity": 4997.74
+      "last_equity": 4999.46,
+      "last_borrow_ts": "2026-12-23T16:01:55+00:00"
     },
     "06-rsi-reversion": {
       "cash": 4150.4568135779555,
@@ -80,29 +86,33 @@
         "EURGBP=X": -508.3242559990678,
         "NZDUSD=X": 791.3040729674684
       },
-      "last_equity": 4996.26
+      "last_equity": 4992.48,
+      "last_borrow_ts": "2026-12-23T16:01:55+00:00"
     },
     "07-bollinger-reversion": {
-      "cash": 3299.975321329173,
+      "cash": 4149.1008832242605,
       "positions": {
         "EURUSD=X": 397.0849294590302,
         "GBPUSD=X": 332.57688395023087,
         "EURJPY=X": 2.4576702442635088,
-        "GBPJPY=X": 2.0579519262430033
+        "GBPJPY=X": 2.0579519262430033,
+        "USDJPY=X": -2.622742413225455,
+        "EURGBP=X": -507.03222063508235
       },
-      "last_equity": 4997.79
+      "last_equity": 4996.1,
+      "last_borrow_ts": "2026-12-23T16:01:55+00:00"
     },
     "08-vol-breakout": {
-      "cash": 6798.06362970882,
+      "cash": 6346.837790046043,
       "positions": {
         "GBPUSD=X": -352.1402300649503,
         "EURJPY=X": -2.602239082161362,
         "GBPJPY=X": -2.1790079219043563,
         "AUDUSD=X": 692.9758439100715,
-        "USDCAD=X": -313.3443404480587,
         "EURUSD=X": -420.49205497516044
       },
-      "last_equity": 5000.14
+      "last_equity": 5000.29,
+      "last_borrow_ts": "2026-12-23T16:01:55+00:00"
     },
     "09-dual-timeframe": {
       "cash": 6898.575000000001,
@@ -118,7 +128,8 @@
         "EURJPY=X": -2.7468079200592155,
         "GBPJPY=X": -2.3000639175657094
       },
-      "last_equity": 5001.87
+      "last_equity": 5004.74,
+      "last_borrow_ts": "2026-12-23T16:01:55+00:00"
     },
     "10-grid": {
       "cash": 4150.447333856841,
@@ -134,8 +145,169 @@
         "USDCAD=X": -295.66973420327326,
         "NZDUSD=X": 791.6478629590158
       },
-      "last_equity": 4998.3
+      "last_equity": 4994.52,
+      "last_borrow_ts": "2026-12-23T16:01:55+00:00"
+    },
+    "11-short-momentum": {
+      "cash": 4998.65,
+      "positions": {
+        "USDJPY=X": 4.631745365166805,
+        "USDCAD=X": 520.9780494581828,
+        "USDCHF=X": 865.1516899296344,
+        "NZDUSD=X": -1397.6891539321655,
+        "EURJPY=X": -4.341508876938484,
+        "GBPJPY=X": -3.6367339219993307
+      },
+      "last_borrow_ts": "2026-12-23T16:01:55+00:00",
+      "last_equity": 4998.65
+    },
+    "12-short-trend": {
+      "cash": 6798.649999999998,
+      "positions": {
+        "EURUSD=X": -421.664167916042,
+        "GBPUSD=X": -353.2736693358455,
+        "USDJPY=X": 2.779047219100083,
+        "AUDUSD=X": -693.4812760055478,
+        "USDCAD=X": 312.5868296749097,
+        "USDCHF=X": 519.0910139577805,
+        "NZDUSD=X": -838.6134923592994,
+        "EURGBP=X": -537.2492836676217,
+        "EURJPY=X": -2.6049053261630903,
+        "GBPJPY=X": -2.182040353199598
+      },
+      "last_borrow_ts": "2026-12-23T16:01:55+00:00",
+      "last_equity": 4998.65
+    },
+    "13-opt-long-call": {
+      "cash": 2000.0,
+      "positions": {},
+      "options": [],
+      "last_equity": 2000.0
+    },
+    "14-opt-long-put": {
+      "cash": 1950.2783320648014,
+      "positions": {},
+      "options": [
+        {
+          "symbol": "EURUSD=X",
+          "kind": "put",
+          "side": 1,
+          "strike": 1.0672,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T16:01:55+00:00",
+          "entry_premium": 0.0129,
+          "multiplier": 9370.314842578711
+        }
+      ],
+      "last_equity": 1998.77
+    },
+    "15-opt-short-put-spread": {
+      "cash": 2000.0,
+      "positions": {},
+      "options": [],
+      "last_equity": 2000.0
+    },
+    "16-opt-short-call-spread": {
+      "cash": 2005.3018051517522,
+      "positions": {},
+      "options": [
+        {
+          "symbol": "EURUSD=X",
+          "kind": "call",
+          "side": -1,
+          "strike": 1.1206,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T16:01:55+00:00",
+          "entry_premium": 0.0016,
+          "multiplier": 9370.314842578711
+        },
+        {
+          "symbol": "EURUSD=X",
+          "kind": "call",
+          "side": 1,
+          "strike": 1.1739,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T16:01:55+00:00",
+          "entry_premium": 0.0,
+          "multiplier": 9370.314842578711
+        }
+      ],
+      "last_equity": 1999.37
+    },
+    "17-opt-iron-condor": {
+      "cash": 2007.9021299075328,
+      "positions": {},
+      "options": [
+        {
+          "symbol": "EURUSD=X",
+          "kind": "put",
+          "side": -1,
+          "strike": 1.0138,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T16:01:55+00:00",
+          "entry_premium": 0.0009,
+          "multiplier": 9370.314842578711
+        },
+        {
+          "symbol": "EURUSD=X",
+          "kind": "put",
+          "side": 1,
+          "strike": 0.9605,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T16:01:55+00:00",
+          "entry_premium": 0.0,
+          "multiplier": 9370.314842578711
+        },
+        {
+          "symbol": "EURUSD=X",
+          "kind": "call",
+          "side": -1,
+          "strike": 1.1206,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T16:01:55+00:00",
+          "entry_premium": 0.0016,
+          "multiplier": 9370.314842578711
+        },
+        {
+          "symbol": "EURUSD=X",
+          "kind": "call",
+          "side": 1,
+          "strike": 1.1739,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T16:01:55+00:00",
+          "entry_premium": 0.0,
+          "multiplier": 9370.314842578711
+        }
+      ],
+      "last_equity": 1998.8
+    },
+    "18-opt-long-straddle": {
+      "cash": 1887.1649912705795,
+      "positions": {},
+      "options": [
+        {
+          "symbol": "EURUSD=X",
+          "kind": "call",
+          "side": 1,
+          "strike": 1.0672,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T16:01:55+00:00",
+          "entry_premium": 0.0164,
+          "multiplier": 9370.314842578711
+        },
+        {
+          "symbol": "EURUSD=X",
+          "kind": "put",
+          "side": 1,
+          "strike": 1.0672,
+          "contracts": 0.4,
+          "expiry": "2027-01-22T16:01:55+00:00",
+          "entry_premium": 0.0129,
+          "multiplier": 9370.314842578711
+        }
+      ],
+      "last_equity": 1997.28
     }
   },
-  "last_run": "2026-12-23T08:37:20+00:00"
+  "last_run": "2026-12-23T16:01:55+00:00"
 }
